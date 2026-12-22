@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harrydev104.github.io/square-footage-calculator-guide/sitemap.xml
+
+
